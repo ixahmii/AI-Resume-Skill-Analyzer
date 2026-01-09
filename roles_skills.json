@@ -1,0 +1,7 @@
+{
+  "AI/ML Engineer": ["python", "machine learning", "deep learning", "nlp", "tensorflow", "keras", "pytorch"],
+  "Data Scientist": ["python", "pandas", "numpy", "statistics", "data analysis", "machine learning"],
+  "Frontend Developer": ["html", "css", "javascript", "react"],
+  "Backend Developer": ["java", "spring", "api", "sql"],
+  "Data Analyst": ["excel", "sql", "power bi", "tableau"]
+}

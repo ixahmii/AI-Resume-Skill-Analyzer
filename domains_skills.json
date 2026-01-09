@@ -1,0 +1,7 @@
+{
+  "Data Science": ["python", "r", "sql", "machine learning", "data analysis", "statistics", "data visualization", "pandas", "numpy"],
+  "Finance": ["financial modeling", "accounting", "budgeting", "risk analysis", "excel", "investment", "audit", "forecasting"],
+  "Healthcare": ["patient care", "medical terminology", "nursing", "pharmacy", "emr systems", "clinical trials"],
+  "Management": ["project management", "leadership", "team management", "strategic planning", "communication", "planning", "budgeting"],
+  "Engineering": ["mechanical", "electrical", "civil", "design", "cad", "product development", "quality control", "maintenance"]
+}
